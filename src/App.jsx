@@ -1,0 +1,17 @@
+import React from "react";
+import AddTask from "./components/AddTask";
+import ListTask from "./components/ListTask";
+import Filter from "./components/Filter";
+
+const App = () => {
+  return (
+    <div className="app">
+      <h1>Redux Todo App</h1>
+      <AddTask />
+      <Filter />
+      <ListTask />
+    </div>
+  );
+};
+
+export default App;
